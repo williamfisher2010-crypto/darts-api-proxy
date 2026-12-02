@@ -1,0 +1,7 @@
+
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "darts-api-proxy-g",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-02"
+}
